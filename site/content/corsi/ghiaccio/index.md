@@ -25,9 +25,9 @@ Le lezioni teoriche si terranno presso la sede SAT di Mori, alle 20.30.
 | mercoledì 16 dicembre 2026 | Equipaggiamento e materiali individuali: casco, imbrago, corda, cordini, moschettoni, discensori, piccozze, ramponi e viti da ghiaccio. **Sede CAI** |
 | martedì 22 dicembre 2026 | Nodi e manovre fondamentali. Tecnica individuale su ghiaccio; introduzione ed eventuale sessione in palestra indoor. **Sede CAI** |
 | <span style="color: #1f5f8b"><strong>domenica 3 gennaio</strong></span> | <span style="color: #1f5f8b">Uscita in palestra di ghiaccio: tecnica individuale di arrampicata su ghiaccio, infissione di chiodi da ghiaccio e abalakov. <strong>Riva di Tures (BZ)</strong></span> |
-| giovedì 7 gennaio 2027 | Morfologia del ghiaccio da cascata e dei ghiacciai; lettura del bollettino nivometeo. **Sede CAI** |
+| giovedì 7 gennaio 2027 | Metodi di riduzione del rischio valanghe. Impiego di ARTVA, sonda e pala. Preparazione di una salita, autosoccorso in valanga e primo soccorso in ambiente innevato. **Sede CAI** |
 | <span style="color: #1f5f8b"><strong>domenica 10 gennaio</strong></span> | <span style="color: #1f5f8b">Esercitazione di ricerca di travolti da valanga con ARTVA. <strong>Armentarola (BZ)</strong></span> |
-| giovedì 14 gennaio | Metodi di riduzione del rischio valanghe. Impiego di ARTVA, sonda e pala. Preparazione di una salita, autosoccorso in valanga e primo soccorso in ambiente innevato. **Sede CAI** |
+| giovedì 14 gennaio | Morfologia del ghiaccio da cascata e dei ghiacciai; lettura del bollettino nivometeo. **Sede CAI** |
 | <span style="color: #1f5f8b"><strong>domenica 17 gennaio</strong></span> | <span style="color: #1f5f8b">Uscita in palestra di ghiaccio: tecnica individuale di arrampicata su ghiaccio, realizzazione di soste e ancoraggi su ghiaccio e corde doppie. <strong>Bletterbach (BZ)</strong></span> |
 | giovedì 21 gennaio | Storia dell’alpinismo su ghiaccio. **Sede CAI** |
 | giovedì 28 gennaio | Catena di sicurezza e tecniche di assicurazione specifiche per il corso ghiaccio: ventrale, classica, bilanciata, secchiello e mezzo barcaiolo. **Palestra indoor** |
